@@ -1,0 +1,6 @@
+{
+  "name": "MediCare Pharmacy",
+  "description": "Trusted medicines, healthcare essentials, and pharmacist-reviewed wellness services across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
